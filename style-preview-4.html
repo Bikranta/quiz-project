@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Style 4 · Warm & Cozy</title>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600&family=Nunito+Sans:wght@400;600&display=swap" rel="stylesheet">
+<style>
+  * { box-sizing: border-box; margin: 0; }
+  body {
+    font-family: 'Nunito Sans', system-ui, sans-serif; color: #3b2a1f; min-height: 100vh; display: grid; place-items: center; padding: 24px;
+    background: linear-gradient(160deg, #f6ead8 0%, #ecd6b8 55%, #d9b892 100%);
+  }
+  .label { position: fixed; top: 16px; left: 16px; font-size: 13px; color: #7a5a40; background: rgba(255,250,242,.7); padding: 6px 12px; border-radius: 8px; }
+  .card {
+    width: 100%; max-width: 520px; background: #fffaf2; border-radius: 20px; padding: 40px 36px;
+    box-shadow: 0 20px 50px rgba(92, 58, 30, .18), 0 2px 6px rgba(92,58,30,.08);
+  }
+  .brand { font-family: 'Fraunces', serif; font-size: 14px; color: #2f5d46; letter-spacing: .04em; margin-bottom: 20px; }
+  .step { font-size: 13px; color: #9a7b60; margin-bottom: 8px; }
+  .progress { height: 6px; background: #f0e2cf; border-radius: 999px; margin-bottom: 28px; }
+  .progress div { width: 33%; height: 100%; background: linear-gradient(90deg, #a0643a, #2f5d46); border-radius: 999px; }
+  h1 { font-family: 'Fraunces', serif; font-weight: 600; font-size: 30px; line-height: 1.25; margin-bottom: 28px; }
+  button {
+    display: flex; align-items: center; gap: 14px; width: 100%; text-align: left;
+    background: #fdf3e6; border: 1.5px solid #ead7bf; border-radius: 14px; padding: 16px 18px; margin-bottom: 12px;
+    font: 600 16px 'Nunito Sans', sans-serif; color: #3b2a1f; cursor: pointer; transition: all .2s;
+  }
+  button:hover { background: #f6e4cc; border-color: #a0643a; box-shadow: 0 4px 14px rgba(160,100,58,.15); }
+  .icon { width: 38px; height: 38px; flex-shrink: 0; display: grid; place-items: center; background: #fff; border-radius: 50%; font-size: 18px; }
+</style>
+</head>
+<body>
+<div class="label">Style 4 · Warm &amp; Cozy</div>
+<div class="card">
+  <p class="brand">☕ BASECAMP COFFEE</p>
+  <p class="step">Question 2 of 6</p>
+  <div class="progress"><div></div></div>
+  <h1>It's Saturday morning. What's the plan?</h1>
+  <button><span class="icon">🧺</span>Farmers market, then a new café across town</button>
+  <button><span class="icon">📋</span>Errands done by 10am. Efficiency!</button>
+  <button><span class="icon">📖</span>Blanket, book, and no plans at all</button>
+</div>
+</body>
+</html>

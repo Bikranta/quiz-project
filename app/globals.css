@@ -1,26 +1,61 @@
 @import "tailwindcss";
 
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
-}
-
 @theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-}
+  --font-sans: var(--font-nunito-sans), system-ui, sans-serif;
+  --font-serif: var(--font-fraunces), Georgia, serif;
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+  --color-espresso: #3b2a1f;
+  --color-muted: #9a7b60;
+  --color-card: #fffaf2;
+  --color-cream: #fffaf2;
+  --color-latte: #fdf3e6;
+  --color-latte-dark: #f6e4cc;
+  --color-sand: #f0e2cf;
+  --color-tan: #ead7bf;
+  --color-coffee: #a0643a;
+  --color-forest: #2f5d46;
+  --color-forest-dark: #244a37;
 }
 
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  background: linear-gradient(160deg, #f6ead8 0%, #ecd6b8 55%, #d9b892 100%);
+  background-attachment: fixed;
+  color: var(--color-espresso);
+  font-family: var(--font-sans);
+}
+
+@keyframes fade-in {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.fade-in {
+  animation: fade-in 0.35s ease-out both;
+}
+
+@keyframes grow-bar {
+  from {
+    transform: scaleX(0);
+  }
+  to {
+    transform: scaleX(1);
+  }
+}
+
+.grow-bar {
+  transform-origin: left;
+  animation: grow-bar 0.8s ease-out both;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .fade-in,
+  .grow-bar {
+    animation: none;
+  }
 }
